@@ -273,7 +273,7 @@ export default function App() {
       </section>
 
       <footer>
-        <h3>TRAINING AT The Pro Center</h3>
+        <h3>TRAINING AT THE PRO CENTER</h3>
 
         <p>4503 S Federal Way</p>
         <p>Boise, ID 83716</p>
