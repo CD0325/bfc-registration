@@ -230,7 +230,7 @@ export default function App() {
                   <option>High School Coach</option>
                   <option>Flyer</option>
                   <option>Instagram</option>
-                  <option>VSG Pro Center</option>
+                  <option>The Pro Center</option>
                   <option>Friend or Teammate</option>
                   <option>Other</option>
                 </select>
@@ -273,7 +273,7 @@ export default function App() {
       </section>
 
       <footer>
-        <h3>TRAINING AT VSG PRO CENTER</h3>
+        <h3>TRAINING AT The Pro Center</h3>
 
         <p>4503 S Federal Way</p>
         <p>Boise, ID 83716</p>
